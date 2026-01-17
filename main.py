@@ -6,7 +6,11 @@
 # 22 23 24 25 26 27 28
 # 29 30 31
 
+# Month
+# Mo Tu We Th Fr Sa Su
 
+print("Month")
+print("Mo Tu We Th Fr Sa Su")
 for i in range(31):
     if i % 7 ==0:
         print()
